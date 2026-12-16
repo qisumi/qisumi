@@ -26,6 +26,7 @@ These are tools and projects that I build, use, or learn from in research and ev
 
 ## 3. Projects & Fun
 
+- [**hollow-knight-lantern**](https://github.com/qisumi/hollow-knight-lantern) · A Chinese-language Hollow Knight mod that tracks missing collectibles, guides you from room to room, and recommends the nearest bench for each target.
 - [**pi-cloud-sync**](https://github.com/qisumi/pi-cloud-sync): Self-hosted configuration/session sync and usage analytics for the pi coding agent.
 - [**pixel-art**](https://github.com/qisumi/pixel-art): A full-stack pixel-art and fuse-bead pattern editor with perceptual color matching.
 - [**fanqie-qimao-downloader**](https://github.com/qisumi/fanqie-qimao-downloader): A FastAPI + Vue application for downloading, managing, exporting, and reading web novels.
