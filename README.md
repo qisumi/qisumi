@@ -15,7 +15,7 @@ I'm a student at Southeast University, mostly learning and working on the geomet
     <td width="15%" valign="top"><code>ICLR 2027</code></td>
     <td width="85%" valign="top">
       <strong>Recovering Weighted Tangent Geometry from a Single-Scale Score Field</strong><br />
-      <sub>Ziqi Zhao, Run Xu, Yu Chen, Chuanzheng Shi, Qingjian Ni</sub><br />
+      <sub>Ziqi Zhao, Run Xu, Chuanzheng Shi, Yu Chen, Qingjian Ni</sub><br />
       Locates an unknown branching junction and recovers its branch directions and relative masses from score evaluations at a single Gaussian noise scale, without differentiating the score.<br />
       <sub><a href="https://arxiv.org/abs/2608.22334">arXiv</a> &nbsp;·&nbsp; <a href="https://github.com/qisumi/recovering-weighted-tangent-geometry">Code</a></sub>
     </td>
